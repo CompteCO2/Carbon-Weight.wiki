@@ -1,2 +1,2 @@
 License
-MIT © Compte CO2 - MJL
+MIT © Compte CO2 - M.J-L
