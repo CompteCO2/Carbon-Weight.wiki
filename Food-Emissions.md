@@ -10,7 +10,7 @@ The food carbon footprint is by design a best estimate, this approximation still
 Here are the factor units in use:
 
 - [kgCO2e/year] = (52[g/week]) / 1000 \* [kgCO2e/kg]
-- [kgCO2e/year] = (52[g/week]) / 1000 _ [kgPackaging/kg] _ [kgCO2e/kgPackaging]
+- [kgCO2e/year] = (52[g/week]) / 1000 \* [kgPackaging/kg] \* [kgCO2e/kgPackaging]
 
 ### Frequency
 
