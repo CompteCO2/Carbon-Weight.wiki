@@ -45,10 +45,17 @@ Note: The distance definition for the haul classification from UK does not stick
 
 Our national co2 emission average "getEmissionAvg()" give us:
 
-- **13 586 peq.kgCO2e/year from food consumption**
+- **--- peq.kgCO2e/year by person**
+- **--- peq.kgCO2e/year by passenger**
 
-This constant is the ratio emission(2019)/#passengers(2019) from the Directorate General of Civil Aviation (DGAC). Only emissions from TARMAAC source commercial aviation, including APU, are considered here (https://eco-calculateur.dta.aviation-civile.gouv.fr/les-chiffres-cles):
+Those constants come from the: 
+
+Directorate General of Civil Aviation (DGAC) - Emissions from TARMAAC source commercial aviation, including APU, are considered here (https://eco-calculateur.dta.aviation-civile.gouv.fr/les-chiffres-cles):
 
 - **Emission**: 2,44 mtCO2e
 - **Passengers**: 179.6 millions
 - **Flights**: 1,57 millions
+
+As well as the The National Institute of Statistics and Economic Studies (INSEE) - which collects, analyses and disseminates information on the French economy and society (https://www.insee.fr/fr/statistiques/5225246#tableau-figure1):
+
+- **Population**: 67,626,396 
