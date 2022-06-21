@@ -95,7 +95,7 @@ Using the ADEME/CEREN source "Citepa Transports Secten edition 2021" - we comput
 
 ### CITEPA - CCO2
 
-Here, the average is a simple ratio:
+Here, the average is a simple ratio as well:
 
 - totalEmission / #inhabitants
 - totalEmission / #vehicles
