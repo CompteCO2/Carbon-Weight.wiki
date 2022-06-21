@@ -36,16 +36,16 @@ The carbon emission per food consumed factors are **expressed in kgCO2e/kg**. Th
 
 We use the factor emission average grouped as the following:
 
-- **Alcohol**: Wine, Beer.
-- **Bread**: Wheat flour.
-- **Cheese**: Cream cheese, all other kinds (goat, hard, soft).
-- **Fish**: Canned tuna, Crustacean, Salmon/Trout (farmed, smoked, steak), Sea Bream/Bass (fillet), Whole wild fish.
-- **Harvest - Exotic**: By boat, by flight.
-- **Harvest - Local**: In Season, Off Season.
-- **Red Meat**: Beef, Lamb chops, Porc (bacon, meat, sausages), Veal.
-- **Rice/Pasta**: Cooked Cereal (quinoa...), Pasta, Rice, Semolina.
-- **soft**: Juice, Soda, Water bottle.
-- **White Meat**: Chicken (breast, legs, whole), Duck Breast, Rabbit, Turkey (breast, legs, whole).
+- **Alcohol**: Wine, Beer - 2.05
+- **Bread**: Wheat flour - 77.9
+- **Cheese**: Cream cheese, all other kinds (goat, hard, soft) - 4.25
+- **Fish**: Canned tuna, Crustacean, Salmon/Trout (farmed, smoked, steak), Sea Bream/Bass (fillet), Whole wild fish - 7.67
+- **Harvest - Exotic**: By boat - 1.3, by flight - 27.4
+- **Harvest - Local**: In Season - 0.3, Off Season - 2.3
+- **Red Meat**: Beef, Lamb chops, Porc (bacon, meat, sausages), Veal - 19.27
+- **Rice/Pasta**: Cooked Cereal (quinoa...), Pasta, Rice, Semolina - 0.7
+- **soft**: Juice, Soda, Water bottle - 0.93
+- **White Meat**: Chicken (breast, legs, whole), Duck Breast, Rabbit, Turkey (breast, legs, whole) - 6.56
 
 ### Carbon Waste Emission Factors
 
