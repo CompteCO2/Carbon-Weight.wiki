@@ -45,8 +45,8 @@ Note: The distance definition for the haul classification from UK does not stick
 
 Our national co2 emission average "getEmissionAvg()" give us:
 
-- **--- peq.kgCO2e/year by person**
-- **--- peq.kgCO2e/year by passenger**
+- **130 kgCO2e/year (by person)**
+- **126 kgCO2e/year (by passenger)**
 
 Those constants come from the: 
 
