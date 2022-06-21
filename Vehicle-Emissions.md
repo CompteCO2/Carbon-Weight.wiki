@@ -85,18 +85,20 @@ The french factor emission constants - gCO2e/km figure - are coming from the "Ci
 
 ## National Average CO2 Emission
 
+We use The National Institute of Statistics and Economic Studies (INSEE) - which collects, analyses and disseminates information on the French economy and society (https://www.insee.fr/fr/statistiques/5225246#tableau-figure1) to retrieve the population count:
+
+- **Population**: 67,626,396 
+
 ### ADEME
 
-Using the ADEME/CEREN source "Citepa Transports Secten edition 2021" - we compute the nation average co2 emission by taking the total private vehicle emission estimated from private vehicle
-divided by the number of vehicle
-
-- **Average Emission Factor** - kWh/(m².year) (per vehicle)
+Using the ADEME/CEREN source "Citepa Transports Secten edition 2021" - we compute the nation average co2 emission by taking the total private vehicle emission estimated from private vehicle divided by the number of person or vehicle.
 
 ### CITEPA - CCO2
 
-Here, the average is a also simple ratio:
+Here, the average is a simple ratio:
 
 - totalEmission / #inhabitants
+- totalEmission / #vehicles
 
 The total emissions of passenger cars and two-wheelers, calculated in the SECTEN report of CITEPA, amount to 80.6 million tons of CO2 on 67.064 million inhabitants.
 
