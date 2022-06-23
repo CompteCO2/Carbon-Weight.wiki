@@ -47,6 +47,9 @@
 
 • **new default**(`dataSet`, `data`)
 
+**`warning`**
+Should not be used : please use the static build method using dataset enum type DataE
+
 #### Parameters
 
 | Name | Type |
