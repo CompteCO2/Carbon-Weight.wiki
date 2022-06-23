@@ -37,7 +37,7 @@ constant data loaded
 
 ▸ `Const` **getDistance**(`fromLat`, `fromLon`, `toLat`, `toLon`): `number`
 
-Compute distance in Km from longitude and lattitude using the haversine formula.
+Compute distance in km from longitude and lattitude using the haversine formula.
 
 **`description`** the law of haversine in brief:
 Given a unit sphere, a "triangle" on the surface of the sphere is defined by the great circles
