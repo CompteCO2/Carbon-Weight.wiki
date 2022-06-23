@@ -130,9 +130,9 @@ Return the average co2 estimation from eating habits in kgCO2e/year.
 It takes the average adult consumption of different foods expressed in g/day from trusted source.
 The formulat we use is as simple as (where frequency is given by week) :
 
-emission = SUM[(dailyAvg _ 365) / 1000 _ carbonEmissionFactor][kgco2e/year] = (365[g/day]) / 1000 \* [kgCO2e/kg]
+emission = SUM[(dailyAvg * 365) / 1000 * carbonEmissionFactor][kgco2e/year] = (365[g/day]) / 1000 \* [kgCO2e/kg]
 
-waste = SUM[(daily _ 365) / 1000 _ wasteRatioFactor \* wasteEmissionFactor][kgco2e/year] = (365[g/day]) / 1000 _ [kgPackaging/kg] _ [kgCO2e/kgPackaging]
+waste = SUM[(daily * 365) / 1000 * wasteRatioFactor \* wasteEmissionFactor][kgco2e/year] = (365[g/day]) / 1000 * [kgPackaging/kg] * [kgCO2e/kgPackaging]
 
 **`warning`**
 Implementation is defined as a lazy singleton that compute only once.
@@ -157,9 +157,9 @@ This approximation still allows you to get an order of magnitude and act.
 
 The formulat we use is as simple as (where frequency is given by week) :
 
-emission = SUM[(weaklyConsumed _ averageWeight _ 52) / 1000 \* carbonEmissionFactor][kgco2e/year] = (52[g/week]) / 1000 \* [kgCO2e/kg]
+emission = SUM[(weaklyConsumed * averageWeight * 52) / 1000 \* carbonEmissionFactor][kgco2e/year] = (52[g/week]) / 1000 \* [kgCO2e/kg]
 
-waste = SUM[(weaklyConsumed _ averageWeight _ 52) / 1000 _ wasteRatioFactor _ wasteEmissionFactor][kgco2e/year] = (52[g/week]) / 1000 _ [kgPackaging/kg] _ [kgCO2e/kgPackaging]
+waste = SUM[(weaklyConsumed * averageWeight * 52) / 1000 * wasteRatioFactor * wasteEmissionFactor][kgco2e/year] = (52[g/week]) / 1000 * [kgPackaging/kg] * [kgCO2e/kgPackaging]
 
 #### Parameters
 
