@@ -1,30 +1,69 @@
 # Class: default
 
+## Type aliases
+
+### Types
+
+Ƭ **Types**: `Object`
+
+#### Type declaration
+
+| Name           | Type           |
+| :------------- | :------------- |
+| `ComsumptionR` | `ComsumptionR` |
+| `ConsumptionT` | `ConsumptionT` |
+| `DataE`        | `DataE`        |
+| `FoodE`        | `FoodE`        |
+| `WasteE`       | `WasteE`       |
+
+## Functions
+
+### buildData
+
+▸ `Const` **buildData**(`dataR`): `DataI`
+
+Transform raw data factors from ADEME to the ones used by the calculator
+
+#### Parameters
+
+| Name    | Type    | Description                                           |
+| :------ | :------ | :---------------------------------------------------- |
+| `dataR` | `DataR` | the raw data coming from the .json referenced sources |
+
+#### Returns
+
+`DataI`
+
+the factors computed (averages/sums) to be used by the calculator
+
 ## Table of contents
 
 ### Constructors
 
-- [constructor](food.default.md#constructor)
+- [constructor](#constructor)
 
 ### Properties
 
-- [avgEmission](food.default.md#avgemission)
-- [data](food.default.md#data)
-- [dataSet](food.default.md#dataset)
+- [avgEmission](#avgemission)
+- [data](#data)
+- [dataSet](#dataset)
 
 ### Methods
 
-- [getData](food.default.md#getdata)
-- [getDataset](food.default.md#getdataset)
-- [getEmissionAvg](food.default.md#getemissionavg)
-- [getEmissionEstimated](food.default.md#getemissionestimated)
-- [build](food.default.md#build)
+- [getData](#getdata)
+- [getDataset](#getdataset)
+- [getEmissionAvg](#getemissionavg)
+- [getEmissionEstimated](#getemissionestimated)
+- [build](#build)
 
 ## Constructors
 
 ### constructor
 
 • **new default**(`dataSet`, `data`)
+
+**`warning`**
+Should not be used : please use the static build method using dataset enum type DataE
 
 #### Parameters
 
@@ -33,19 +72,11 @@
 | `dataSet` | `ADEME_2022` |
 | `data`    | `DataI`      |
 
-#### Defined in
-
-[food/index.ts:56](https://github.com/CompteCO2/Carbon-Weight/blob/616756c/src/food/index.ts#L56)
-
 ## Properties
 
 ### avgEmission
 
 • `Private` **avgEmission**: `undefined` \| `ComsumptionR`
-
-#### Defined in
-
-[food/index.ts:52](https://github.com/CompteCO2/Carbon-Weight/blob/616756c/src/food/index.ts#L52)
 
 ---
 
@@ -53,19 +84,11 @@
 
 • `Private` **data**: `DataI`
 
-#### Defined in
-
-[food/index.ts:53](https://github.com/CompteCO2/Carbon-Weight/blob/616756c/src/food/index.ts#L53)
-
 ---
 
 ### dataSet
 
 • `Private` **dataSet**: `ADEME_2022`
-
-#### Defined in
-
-[food/index.ts:54](https://github.com/CompteCO2/Carbon-Weight/blob/616756c/src/food/index.ts#L54)
 
 ## Methods
 
@@ -81,10 +104,6 @@ Return the current data constants loaded
 
 constant data loaded
 
-#### Defined in
-
-[food/index.ts:82](https://github.com/CompteCO2/Carbon-Weight/blob/616756c/src/food/index.ts#L82)
-
 ---
 
 ### getDataset
@@ -98,10 +117,6 @@ Return the inner data set name
 `ADEME_2022`
 
 constant data loaded
-
-#### Defined in
-
-[food/index.ts:89](https://github.com/CompteCO2/Carbon-Weight/blob/616756c/src/food/index.ts#L89)
 
 ---
 
@@ -127,10 +142,6 @@ Implementation is defined as a lazy singleton that compute only once.
 `ComsumptionR`
 
 The estimated co2 emission in kgCO2e/year
-
-#### Defined in
-
-[food/index.ts:151](https://github.com/CompteCO2/Carbon-Weight/blob/616756c/src/food/index.ts#L151)
 
 ---
 
@@ -163,15 +174,11 @@ waste = SUM[(weaklyConsumed _ averageWeight _ 52) / 1000 _ wasteRatioFactor _ wa
 the estimated emission emissions in kgCO2e/year
 { -1, -1 } in case of error
 
-#### Defined in
-
-[food/index.ts:112](https://github.com/CompteCO2/Carbon-Weight/blob/616756c/src/food/index.ts#L112)
-
 ---
 
 ### build
 
-▸ `Static` **build**(`dataset`): [`default`](food.default.md)
+▸ `Static` **build**(`dataset`): [`default`]()
 
 Create a calculator instance from dataset
 
@@ -183,10 +190,6 @@ Create a calculator instance from dataset
 
 #### Returns
 
-[`default`](food.default.md)
+[`default`]()
 
 new House calculator - Throw error if dataset not loaded.
-
-#### Defined in
-
-[food/index.ts:68](https://github.com/CompteCO2/Carbon-Weight/blob/616756c/src/food/index.ts#L68)
