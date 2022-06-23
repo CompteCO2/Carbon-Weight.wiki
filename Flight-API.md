@@ -1,5 +1,83 @@
 # Class: default
 
+## Type aliases
+
+### Types
+
+Ƭ **Types**: `Object`
+
+#### Type declaration
+
+| Name        | Type        |
+| :---------- | :---------- |
+| `AirportI`  | `AirportI`  |
+| `AirportsI` | `AirportsI` |
+| `DataE`     | `DataE`     |
+| `FlightI`   | `FlightI`   |
+| `HaulE`     | `HaulE`     |
+| `SeatE`     | `SeatE`     |
+
+#### Defined in
+
+[flight/index.ts:16](https://github.com/CompteCO2/Carbon-Weight/blob/5a2d1de/src/flight/index.ts#L16)
+
+## Functions
+
+### getAirports
+
+▸ `Const` **getAirports**(): `AirportsI`
+
+Return the available airports
+
+#### Returns
+
+`AirportsI`
+
+constant data loaded
+
+#### Defined in
+
+[flight/index.ts:38](https://github.com/CompteCO2/Carbon-Weight/blob/5a2d1de/src/flight/index.ts#L38)
+
+---
+
+### getDistance
+
+▸ `Const` **getDistance**(`fromLat`, `fromLon`, `toLat`, `toLon`): `number`
+
+Compute distance in Km from longitude and lattitude using the haversine formula.
+
+**`description`** the law of haversine in brief:
+Given a unit sphere, a "triangle" on the surface of the sphere is defined by the great circles
+connecting three points u, v, and w on the sphere.
+If the lengths of these three sides are a (from u to v), b (from u to w), and c (from v to w),
+and the angle of the corner opposite c is C, then the law of haversines states:
+
+hav(c) = hav(a - b) + sin(a) _ sin(b) _ hav(C)
+
+Since this is a unit sphere, the lengths a, b, and c are simply equal to the angles (in radians)
+subtended by those sides from the center of the sphere (for a non-unit sphere,
+each of these arc lengths is equal to its central angle multiplied by the radius R of the sphere).
+
+#### Parameters
+
+| Name      | Type     | Description                         |
+| :-------- | :------- | :---------------------------------- |
+| `fromLat` | `number` | Lattitude of the point of departure |
+| `fromLon` | `number` | Longitude of the point of departure |
+| `toLat`   | `number` | Lattitude of the point of arrival   |
+| `toLon`   | `number` | Longitude of the point of arrival   |
+
+#### Returns
+
+`number`
+
+the distance in Km
+
+#### Defined in
+
+[flight/index.ts:64](https://github.com/CompteCO2/Carbon-Weight/blob/5a2d1de/src/flight/index.ts#L64)
+
 ## Table of contents
 
 ### Constructors
@@ -9,6 +87,7 @@
 ### Properties
 
 - [avgEmission](flight.default.md#avgemission)
+- [avgEmissionByPassenger](flight.default.md#avgemissionbypassenger)
 - [data](flight.default.md#data)
 - [dataSet](flight.default.md#dataset)
 
@@ -17,6 +96,7 @@
 - [getData](flight.default.md#getdata)
 - [getDataset](flight.default.md#getdataset)
 - [getEmissionAvg](flight.default.md#getemissionavg)
+- [getEmissionAvgByPassenger](flight.default.md#getemissionavgbypassenger)
 - [getEmissionEstimated](flight.default.md#getemissionestimated)
 - [getHaulFactor](flight.default.md#gethaulfactor)
 - [build](flight.default.md#build)
@@ -36,7 +116,7 @@
 
 #### Defined in
 
-[flight/index.ts:71](https://github.com/CompteCO2/Carbon-Weight/blob/616756c/src/flight/index.ts#L71)
+[flight/index.ts:90](https://github.com/CompteCO2/Carbon-Weight/blob/5a2d1de/src/flight/index.ts#L90)
 
 ## Properties
 
@@ -46,7 +126,17 @@
 
 #### Defined in
 
-[flight/index.ts:67](https://github.com/CompteCO2/Carbon-Weight/blob/616756c/src/flight/index.ts#L67)
+[flight/index.ts:85](https://github.com/CompteCO2/Carbon-Weight/blob/5a2d1de/src/flight/index.ts#L85)
+
+---
+
+### avgEmissionByPassenger
+
+• `Private` **avgEmissionByPassenger**: `undefined` \| `number`
+
+#### Defined in
+
+[flight/index.ts:86](https://github.com/CompteCO2/Carbon-Weight/blob/5a2d1de/src/flight/index.ts#L86)
 
 ---
 
@@ -56,7 +146,7 @@
 
 #### Defined in
 
-[flight/index.ts:68](https://github.com/CompteCO2/Carbon-Weight/blob/616756c/src/flight/index.ts#L68)
+[flight/index.ts:87](https://github.com/CompteCO2/Carbon-Weight/blob/5a2d1de/src/flight/index.ts#L87)
 
 ---
 
@@ -66,7 +156,7 @@
 
 #### Defined in
 
-[flight/index.ts:69](https://github.com/CompteCO2/Carbon-Weight/blob/616756c/src/flight/index.ts#L69)
+[flight/index.ts:88](https://github.com/CompteCO2/Carbon-Weight/blob/5a2d1de/src/flight/index.ts#L88)
 
 ## Methods
 
@@ -84,7 +174,7 @@ constant data loaded
 
 #### Defined in
 
-[flight/index.ts:97](https://github.com/CompteCO2/Carbon-Weight/blob/616756c/src/flight/index.ts#L97)
+[flight/index.ts:117](https://github.com/CompteCO2/Carbon-Weight/blob/5a2d1de/src/flight/index.ts#L117)
 
 ---
 
@@ -102,7 +192,7 @@ constant data loaded
 
 #### Defined in
 
-[flight/index.ts:104](https://github.com/CompteCO2/Carbon-Weight/blob/616756c/src/flight/index.ts#L104)
+[flight/index.ts:124](https://github.com/CompteCO2/Carbon-Weight/blob/5a2d1de/src/flight/index.ts#L124)
 
 ---
 
@@ -110,21 +200,41 @@ constant data loaded
 
 ▸ **getEmissionAvg**(): `number`
 
-Return the average co2 estimation in peq.kgCO2e/year.
+Return the average co2 estimation in peq.kgCO2e/year (per person).
 
 **`description`**
-This constant is the ratio emission(2019)/#passengers(2019) from
-the Directorate General of Civil Aviation (DGAC).
+This constant is the ratio totalEmission/#people
 
 #### Returns
 
 `number`
 
-The average co2 emission in peq.kgCO2e/year.
+The average co2 emission in peq.kgCO2e/year (per person).
 
 #### Defined in
 
-[flight/index.ts:178](https://github.com/CompteCO2/Carbon-Weight/blob/616756c/src/flight/index.ts#L178)
+[flight/index.ts:197](https://github.com/CompteCO2/Carbon-Weight/blob/5a2d1de/src/flight/index.ts#L197)
+
+---
+
+### getEmissionAvgByPassenger
+
+▸ **getEmissionAvgByPassenger**(): `number`
+
+Return the average co2 estimation in peq.kgCO2e/year (per passenger).
+
+**`description`**
+This constant is the ratio totalEmission/#passenger
+
+#### Returns
+
+`number`
+
+The average co2 emission in peq.kgCO2e/year (per passenger).
+
+#### Defined in
+
+[flight/index.ts:213](https://github.com/CompteCO2/Carbon-Weight/blob/5a2d1de/src/flight/index.ts#L213)
 
 ---
 
@@ -161,7 +271,7 @@ the estimated flight emissions for the passengers in kgCO2e
 
 #### Defined in
 
-[flight/index.ts:142](https://github.com/CompteCO2/Carbon-Weight/blob/616756c/src/flight/index.ts#L142)
+[flight/index.ts:162](https://github.com/CompteCO2/Carbon-Weight/blob/5a2d1de/src/flight/index.ts#L162)
 
 ---
 
@@ -185,7 +295,7 @@ emission factor in kgCO2e/peq.km
 
 #### Defined in
 
-[flight/index.ts:113](https://github.com/CompteCO2/Carbon-Weight/blob/616756c/src/flight/index.ts#L113)
+[flight/index.ts:133](https://github.com/CompteCO2/Carbon-Weight/blob/5a2d1de/src/flight/index.ts#L133)
 
 ---
 
@@ -209,4 +319,4 @@ new House calculator - Throw error if dataset not loaded.
 
 #### Defined in
 
-[flight/index.ts:83](https://github.com/CompteCO2/Carbon-Weight/blob/616756c/src/flight/index.ts#L83)
+[flight/index.ts:103](https://github.com/CompteCO2/Carbon-Weight/blob/5a2d1de/src/flight/index.ts#L103)
