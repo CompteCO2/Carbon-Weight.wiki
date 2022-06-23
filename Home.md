@@ -14,13 +14,13 @@ Here are the methodologies and data used for our CO2 emission calculator. We exp
 
 # API
 
-## [Flight](/CompteCO2/Carbon-Weight/wiki/flight)
+## [Flight](/CompteCO2/Carbon-Weight/wiki/Flight-API)
 
-## [Food](/CompteCO2/Carbon-Weight/wiki/food)
+## [Food](/CompteCO2/Carbon-Weight/wiki/Food-API)
 
-## [House](/CompteCO2/Carbon-Weight/wiki/house)
+## [House](/CompteCO2/Carbon-Weight/wiki/House-API)
 
-## [Vehicle](/CompteCO2/Carbon-Weight/wiki/vehicle)
+## [Vehicle](/CompteCO2/Carbon-Weight/wiki/Vehicle-API)
 
 # Contribute
 
