@@ -70,14 +70,14 @@ the distance in km
 
 ### Constructors
 
-- [constructor](flight.default.md#constructor)
+- [constructor](#constructor)
 
 ### Properties
 
-- [avgEmission](flight.default.md#avgemission)
-- [avgEmissionByPassenger](flight.default.md#avgemissionbypassenger)
-- [data](flight.default.md#data)
-- [dataSet](flight.default.md#dataset)
+- [avgEmission](#avgemission)
+- [avgEmissionByPassenger](#avgemissionbypassenger)
+- [data](#data)
+- [dataSet](#dataset)
 
 ### Methods
 
