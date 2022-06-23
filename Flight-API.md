@@ -17,10 +17,6 @@
 | `HaulE`     | `HaulE`     |
 | `SeatE`     | `SeatE`     |
 
-#### Defined in
-
-[flight/index.ts:16](https://github.com/CompteCO2/Carbon-Weight/blob/5a2d1de/src/flight/index.ts#L16)
-
 ## Functions
 
 ### getAirports
@@ -34,10 +30,6 @@ Return the available airports
 `AirportsI`
 
 constant data loaded
-
-#### Defined in
-
-[flight/index.ts:38](https://github.com/CompteCO2/Carbon-Weight/blob/5a2d1de/src/flight/index.ts#L38)
 
 ---
 
@@ -53,7 +45,7 @@ connecting three points u, v, and w on the sphere.
 If the lengths of these three sides are a (from u to v), b (from u to w), and c (from v to w),
 and the angle of the corner opposite c is C, then the law of haversines states:
 
-hav(c) = hav(a - b) + sin(a) _ sin(b) _ hav(C)
+hav(c) = hav(a - b) + sin(a) * sin(b) * hav(C)
 
 Since this is a unit sphere, the lengths a, b, and c are simply equal to the angles (in radians)
 subtended by those sides from the center of the sphere (for a non-unit sphere,
@@ -72,11 +64,7 @@ each of these arc lengths is equal to its central angle multiplied by the radius
 
 `number`
 
-the distance in Km
-
-#### Defined in
-
-[flight/index.ts:64](https://github.com/CompteCO2/Carbon-Weight/blob/5a2d1de/src/flight/index.ts#L64)
+the distance in km
 
 ## Table of contents
 
@@ -114,19 +102,11 @@ the distance in Km
 | `dataSet` | `ADEME_2022` |
 | `data`    | `DataI`      |
 
-#### Defined in
-
-[flight/index.ts:90](https://github.com/CompteCO2/Carbon-Weight/blob/5a2d1de/src/flight/index.ts#L90)
-
 ## Properties
 
 ### avgEmission
 
 • `Private` **avgEmission**: `undefined` \| `number`
-
-#### Defined in
-
-[flight/index.ts:85](https://github.com/CompteCO2/Carbon-Weight/blob/5a2d1de/src/flight/index.ts#L85)
 
 ---
 
@@ -134,29 +114,17 @@ the distance in Km
 
 • `Private` **avgEmissionByPassenger**: `undefined` \| `number`
 
-#### Defined in
-
-[flight/index.ts:86](https://github.com/CompteCO2/Carbon-Weight/blob/5a2d1de/src/flight/index.ts#L86)
-
 ---
 
 ### data
 
 • `Private` **data**: `DataI`
 
-#### Defined in
-
-[flight/index.ts:87](https://github.com/CompteCO2/Carbon-Weight/blob/5a2d1de/src/flight/index.ts#L87)
-
 ---
 
 ### dataSet
 
 • `Private` **dataSet**: `ADEME_2022`
-
-#### Defined in
-
-[flight/index.ts:88](https://github.com/CompteCO2/Carbon-Weight/blob/5a2d1de/src/flight/index.ts#L88)
 
 ## Methods
 
@@ -172,10 +140,6 @@ Return the current data constants loaded
 
 constant data loaded
 
-#### Defined in
-
-[flight/index.ts:117](https://github.com/CompteCO2/Carbon-Weight/blob/5a2d1de/src/flight/index.ts#L117)
-
 ---
 
 ### getDataset
@@ -189,10 +153,6 @@ Return the inner data set name
 `ADEME_2022`
 
 constant data loaded
-
-#### Defined in
-
-[flight/index.ts:124](https://github.com/CompteCO2/Carbon-Weight/blob/5a2d1de/src/flight/index.ts#L124)
 
 ---
 
@@ -211,10 +171,6 @@ This constant is the ratio totalEmission/#people
 
 The average co2 emission in peq.kgCO2e/year (per person).
 
-#### Defined in
-
-[flight/index.ts:197](https://github.com/CompteCO2/Carbon-Weight/blob/5a2d1de/src/flight/index.ts#L197)
-
 ---
 
 ### getEmissionAvgByPassenger
@@ -232,10 +188,6 @@ This constant is the ratio totalEmission/#passenger
 
 The average co2 emission in peq.kgCO2e/year (per passenger).
 
-#### Defined in
-
-[flight/index.ts:213](https://github.com/CompteCO2/Carbon-Weight/blob/5a2d1de/src/flight/index.ts#L213)
-
 ---
 
 ### getEmissionEstimated
@@ -250,7 +202,7 @@ use the factor emission expressed in kgCO2e/peq.km (peq = person equivalent) to
 get our first estimation per equivalent person:
 
 - Emission = Distance \* Factor
-- [kgCO2e/year] = [Km/year] \* [kgCO2e/km]
+- [kgCO2e/year] = [km/year] \* [kgCO2e/km]
 
 Finally, we add a factor depending on the class of the seat taken
 (economy class, business class, first class).
@@ -269,10 +221,6 @@ Finally, we add a factor depending on the class of the seat taken
 the estimated flight emissions for the passengers in kgCO2e
 -1 in case of error (e.g. missing IATA airport)
 
-#### Defined in
-
-[flight/index.ts:162](https://github.com/CompteCO2/Carbon-Weight/blob/5a2d1de/src/flight/index.ts#L162)
-
 ---
 
 ### getHaulFactor
@@ -285,7 +233,7 @@ Retrieve the emission factor from the flight distance
 
 | Name       | Type     | Description                  |
 | :--------- | :------- | :--------------------------- |
-| `distance` | `number` | distance of the flight in Km |
+| `distance` | `number` | distance of the flight in km |
 
 #### Returns
 
@@ -293,15 +241,11 @@ Retrieve the emission factor from the flight distance
 
 emission factor in kgCO2e/peq.km
 
-#### Defined in
-
-[flight/index.ts:133](https://github.com/CompteCO2/Carbon-Weight/blob/5a2d1de/src/flight/index.ts#L133)
-
 ---
 
 ### build
 
-▸ `Static` **build**(`dataset`): [`default`](flight.default.md)
+▸ `Static` **build**(`dataset`)
 
 Create a calculator instance from dataset
 
@@ -313,10 +257,4 @@ Create a calculator instance from dataset
 
 #### Returns
 
-[`default`](flight.default.md)
-
 new House calculator - Throw error if dataset not loaded.
-
-#### Defined in
-
-[flight/index.ts:103](https://github.com/CompteCO2/Carbon-Weight/blob/5a2d1de/src/flight/index.ts#L103)
