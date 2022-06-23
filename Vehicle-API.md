@@ -123,8 +123,8 @@ Return the average co2 estimation from PC (private vehicle) in kgCO2e/year (by p
 It is a simple proportion taking the total private vehicle emission estimated from private vehicle
 divided by the number of people.
 
-emission = emissions / #people
-[kgCO2e/year/vehicle] = [kgCO2e/kg/year] / [people]
+- emission = emissions / #people
+- [kgCO2e/year/vehicle] = [kgCO2e/kg/year] / [people]
 
 #### Returns
 
@@ -144,8 +144,8 @@ Return the average co2 estimation by PC (private vehicle) in kgCO2e/year (by veh
 It is a simple proportion taking the total private vehicle emission estimated from private vehicle
 divided by the number of vehicle.
 
-emission = emissions / #vehicles
-[kgCO2e/year/vehicle] = [kgCO2e/kg/year] / [vehicle]
+- emission = emissions / #vehicles
+- [kgCO2e/year/vehicle] = [kgCO2e/kg/year] / [vehicle]
 
 #### Returns
 
@@ -216,8 +216,8 @@ So, the formula is kinda the same as the one used in "Registration Card".
 The change is on the emission factors that come from statistical source and
 already include vehicle aging.
 
-Emission = Mileage * Factor / 1000
-[kgCO2e/year] = [Km/year] * [kgCO2e/km]
+- Emission = Mileage * Factor / 1000
+- [kgCO2e/year] = [Km/year] * [kgCO2e/km]
 
 #### Parameters
 
