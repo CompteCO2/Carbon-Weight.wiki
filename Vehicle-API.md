@@ -1,32 +1,54 @@
 # Class: default
 
+## Type aliases
+
+### Types
+
+Ƭ **Types**: `Object`
+
+#### Type declaration
+
+| Name           | Type           |
+| :------------- | :------------- |
+| `ConsumptionT` | `ConsumptionT` |
+| `DataE`        | `DataE`        |
+| `FuelE`        | `FuelE`        |
+| `ModelT`       | `ModelT`       |
+| `VehicleE`     | `VehicleE`     |
+| `VehicleT`     | `VehicleT`     |
+
 ## Table of contents
 
 ### Constructors
 
-- [constructor](vehicle.default.md#constructor)
+- [constructor](#constructor)
 
 ### Properties
 
-- [avgEmission](vehicle.default.md#avgemission)
-- [data](vehicle.default.md#data)
-- [dataSet](vehicle.default.md#dataset)
+- [avgEmission](#avgemission)
+- [avgEmissionByVehicle](#avgemissionbyvehicle)
+- [data](#data)
+- [dataSet](#dataset)
 
 ### Methods
 
-- [getData](vehicle.default.md#getdata)
-- [getDataset](vehicle.default.md#getdataset)
-- [getEmissionAvg](vehicle.default.md#getemissionavg)
-- [getEmissionConsumed](vehicle.default.md#getemissionconsumed)
-- [getEmissionEstimated](vehicle.default.md#getemissionestimated)
-- [getEmissionMileage](vehicle.default.md#getemissionmileage)
-- [build](vehicle.default.md#build)
+- [getData](#getdata)
+- [getDataset](#getdataset)
+- [getEmissionAvg](#getemissionavg)
+- [getEmissionAvgByVehicle](#getemissionavgbyvehicle)
+- [getEmissionConsumed](#getemissionconsumed)
+- [getEmissionEstimated](#getemissionestimated)
+- [getEmissionMileage](#getemissionmileage)
+- [build](#build)
 
 ## Constructors
 
 ### constructor
 
 • **new default**(`dataSet`, `data`)
+
+**`warning`**
+Should not be used : please use the static build method using dataset enum type DataE
 
 #### Parameters
 
@@ -35,19 +57,17 @@
 | `dataSet` | `DataE` |
 | `data`    | `DataI` |
 
-#### Defined in
-
-[vehicle/index.ts:19](https://github.com/CompteCO2/Carbon-Weight/blob/616756c/src/vehicle/index.ts#L19)
-
 ## Properties
 
 ### avgEmission
 
 • `Private` **avgEmission**: `undefined` \| `number`
 
-#### Defined in
+---
 
-[vehicle/index.ts:15](https://github.com/CompteCO2/Carbon-Weight/blob/616756c/src/vehicle/index.ts#L15)
+### avgEmissionByVehicle
+
+• `Private` **avgEmissionByVehicle**: `undefined` \| `number`
 
 ---
 
@@ -55,19 +75,11 @@
 
 • `Private` **data**: `DataI`
 
-#### Defined in
-
-[vehicle/index.ts:16](https://github.com/CompteCO2/Carbon-Weight/blob/616756c/src/vehicle/index.ts#L16)
-
 ---
 
 ### dataSet
 
 • `Private` **dataSet**: `DataE`
-
-#### Defined in
-
-[vehicle/index.ts:17](https://github.com/CompteCO2/Carbon-Weight/blob/616756c/src/vehicle/index.ts#L17)
 
 ## Methods
 
@@ -83,10 +95,6 @@ Return the current data constants loaded
 
 constant data loaded
 
-#### Defined in
-
-[vehicle/index.ts:45](https://github.com/CompteCO2/Carbon-Weight/blob/616756c/src/vehicle/index.ts#L45)
-
 ---
 
 ### getDataset
@@ -101,19 +109,36 @@ Return the inner data set name
 
 constant data loaded
 
-#### Defined in
-
-[vehicle/index.ts:52](https://github.com/CompteCO2/Carbon-Weight/blob/616756c/src/vehicle/index.ts#L52)
-
 ---
 
 ### getEmissionAvg
 
 ▸ **getEmissionAvg**(): `number`
 
-Return the average co2 estimation from PC (private vehicle) in kgCO2e/year.
+Return the average co2 estimation from PC (private vehicle) in kgCO2e/year (by person).
 
 **`todo`** review, source and explain differents computation
+
+**`description`**
+It is a simple proportion taking the total private vehicle emission estimated from private vehicle
+divided by the number of people.
+
+emission = emissions / #people
+[kgCO2e/year/vehicle] = [kgCO2e/kg/year] / [people]
+
+#### Returns
+
+`number`
+
+The estimated co2 emission in kgCO2e/year (per people)
+
+---
+
+### getEmissionAvgByVehicle
+
+▸ **getEmissionAvgByVehicle**(): `number`
+
+Return the average co2 estimation by PC (private vehicle) in kgCO2e/year (by vehicle).
 
 **`description`**
 It is a simple proportion taking the total private vehicle emission estimated from private vehicle
@@ -127,10 +152,6 @@ emission = emissions / #vehicles
 `number`
 
 The estimated co2 emission in kgCO2e/year (per vehicle)
-
-#### Defined in
-
-[vehicle/index.ts:117](https://github.com/CompteCO2/Carbon-Weight/blob/616756c/src/vehicle/index.ts#L117)
 
 ---
 
@@ -150,8 +171,8 @@ Using consumption
 - [kgCO2e/year] = [L/year] \* [kgCO2e/L]
 
 Using Mileage & MPG
-Emission = MPG _ (Mileage / 100) _ Factor
-[kgCO2e/year] = [L/100Km] _ [100Km/year] _ [kgCO2e/L]
+Emission = MPG * (Mileage / 100) * Factor
+[kgCO2e/year] = [L/100Km] * [100Km/year] * [kgCO2e/L]
 
 Although this computation method is the most precise, it relies on a parameter
 that could be quite uncertain (depends on personal measure) or
@@ -171,10 +192,6 @@ if not measured properly.
 
 the emission in kgCO2/year
 -1 in case of error (missing information)
-
-#### Defined in
-
-[vehicle/index.ts:82](https://github.com/CompteCO2/Carbon-Weight/blob/616756c/src/vehicle/index.ts#L82)
 
 ---
 
@@ -199,8 +216,8 @@ So, the formula is kinda the same as the one used in "Registration Card".
 The change is on the emission factors that come from statistical source and
 already include vehicle aging.
 
-Emission = Mileage _ Factor / 1000
-[kgCO2e/year] = [Km/year] _ [kgCO2e/km]
+Emission = Mileage * Factor / 1000
+[kgCO2e/year] = [Km/year] * [kgCO2e/km]
 
 #### Parameters
 
@@ -214,10 +231,6 @@ Emission = Mileage _ Factor / 1000
 
 the estimated emission in kgCO2e/year
 -1 in case of error (cannot find the data for this type of vehicle)
-
-#### Defined in
-
-[vehicle/index.ts:197](https://github.com/CompteCO2/Carbon-Weight/blob/616756c/src/vehicle/index.ts#L197)
 
 ---
 
@@ -238,15 +251,15 @@ We thus use an extra factor that takes into account aging.
 The computation could use the factor emission expressed in **gCO2e/km**
 which can be found on the registration card - V.7 field (EU):
 
-- Emission = Mileage _ Factor _ YearCorrection
-- [kgCO2e/year] = [Km/year] _ [gCO2e/km] / 1000 _ Cste
+- Emission = Mileage * Factor * YearCorrection
+- [kgCO2e/year] = [Km/year] * [gCO2e/km] / 1000 * Cste
 
 Or it could either use the fuel consumption factor expressed in "L/100Km".
 We find back the formula of the first method using the fuel consumption factor
 coerced with the extra aging factor:
 
-- Emission = MPG _ (Mileage / 100) _ FuelEmissionFactor \* YearCorrection
-- [kgCO2e/year] = [L/100Km] _ [100Km/year] _ [kgCO2e/L] \* Cste
+- Emission = MPG * (Mileage / 100) * FuelEmissionFactor \* YearCorrection
+- [kgCO2e/year] = [L/100Km] * [100Km/year] * [kgCO2e/L] \* Cste
 
 #### Parameters
 
@@ -261,15 +274,11 @@ coerced with the extra aging factor:
 the estimated emission in kgCO2/year
 -1 in case of error (missing information)
 
-#### Defined in
-
-[vehicle/index.ts:152](https://github.com/CompteCO2/Carbon-Weight/blob/616756c/src/vehicle/index.ts#L152)
-
 ---
 
 ### build
 
-▸ `Static` **build**(`dataset`): [`default`](vehicle.default.md)
+▸ `Static` **build**(`dataset`): [`default`]()
 
 Create a calculator instance from dataset
 
@@ -281,10 +290,6 @@ Create a calculator instance from dataset
 
 #### Returns
 
-[`default`](vehicle.default.md)
+[`default`]()
 
 new House calculator - Throw error if dataset not loaded.
-
-#### Defined in
-
-[vehicle/index.ts:31](https://github.com/CompteCO2/Carbon-Weight/blob/616756c/src/vehicle/index.ts#L31)
