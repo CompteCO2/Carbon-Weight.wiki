@@ -4,9 +4,9 @@ Here are the methodologies and data used for our CO2 emission calculator. We exp
 
 # Methodologies & Data Sources
 
-## [Food Emissions](/CompteCO2/Carbon-Weight/wiki/Food-Emissions)
-
 ## [Flight Emissions](/CompteCO2/Carbon-Weight/wiki/Flight-Emissions)
+
+## [Food Emissions](/CompteCO2/Carbon-Weight/wiki/Food-Emissions)
 
 ## [House Emissions](/CompteCO2/Carbon-Weight/wiki/House-Emissions)
 
@@ -14,9 +14,9 @@ Here are the methodologies and data used for our CO2 emission calculator. We exp
 
 # API
 
-## [Food](/CompteCO2/Carbon-Weight/wiki/food)
-
 ## [Flight](/CompteCO2/Carbon-Weight/wiki/flight)
+
+## [Food](/CompteCO2/Carbon-Weight/wiki/food)
 
 ## [House](/CompteCO2/Carbon-Weight/wiki/house)
 
