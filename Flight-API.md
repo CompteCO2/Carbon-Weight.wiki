@@ -81,13 +81,13 @@ the distance in km
 
 ### Methods
 
-- [getData](flight.default.md#getdata)
-- [getDataset](flight.default.md#getdataset)
-- [getEmissionAvg](flight.default.md#getemissionavg)
-- [getEmissionAvgByPassenger](flight.default.md#getemissionavgbypassenger)
-- [getEmissionEstimated](flight.default.md#getemissionestimated)
-- [getHaulFactor](flight.default.md#gethaulfactor)
-- [build](flight.default.md#build)
+- [getData](#getdata)
+- [getDataset](#getdataset)
+- [getEmissionAvg](#getemissionavg)
+- [getEmissionAvgByPassenger](#getemissionavgbypassenger)
+- [getEmissionEstimated](#getemissionestimated)
+- [getHaulFactor](#gethaulfactor)
+- [build](#build)
 
 ## Constructors
 
