@@ -20,6 +20,8 @@ Three datasets are currently available to compute emissions:
 
 - ADEME (2022) - French Agency for Ecological Transition
 - CCO2 (2022) - Aggregation of ADEME & CITEPA with some correction coefficients.
+- CCO2 (2021) - Aggregation of ADEME & CITEPA with some correction coefficients.
+- CITEPA (2022) - Technical Reference Center for Air Pollution and Climate Change (Non-Profit Association)
 - CITEPA (2021) - Technical Reference Center for Air Pollution and Climate Change (Non-Profit Association)
 
 ### Note
@@ -100,6 +102,6 @@ Here, the average is a simple ratio as well:
 - totalEmission / #inhabitants
 - totalEmission / #vehicles
 
-The total emissions of passenger cars and two-wheelers, calculated in the SECTEN report of CITEPA, amount to 80.6 million tons of CO2 on 67.064 million inhabitants.
+The total emissions of passenger cars and two-wheelers, calculated in the SECTEN report of CITEPA, amount to 67.13 million tons of CO2 (80.6 the previous year).
 
 This figure does not take into account all the emissions of the French road transport, i.e. 113.6 million tons of CO2 in 2020, in order to compare only the emissions of our private cars given by the carbon calculator, with the national average of our private cars.
