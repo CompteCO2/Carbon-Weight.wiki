@@ -16,34 +16,30 @@
 | `HouseT` | `HouseT` |
 | `YearE` | `YearE` |
 
-#### Defined in
-
-[house/index.ts:11](https://github.com/CompteCO2/Carbon-Weight/blob/5a2d1de/src/house/index.ts#L11)
-
 ## Table of contents
 
 ### Constructors
 
-- [constructor](house.default.md#constructor)
+- [constructor](#constructor)
 
 ### Properties
 
-- [avgEmission](house.default.md#avgemission)
-- [avgEmissionByHouse](house.default.md#avgemissionbyhouse)
-- [data](house.default.md#data)
-- [dataSet](house.default.md#dataset)
-- [emissionFromStudy](house.default.md#emissionfromstudy)
+- [avgEmission](#avgemission)
+- [avgEmissionByHouse](#avgemissionbyhouse)
+- [data](#data)
+- [dataSet](#dataset)
+- [emissionFromStudy](#emissionfromstudy)
 
 ### Methods
 
-- [computeStudy](house.default.md#computestudy)
-- [getData](house.default.md#getdata)
-- [getDataset](house.default.md#getdataset)
-- [getEmissionAvg](house.default.md#getemissionavg)
-- [getEmissionAvgByHouse](house.default.md#getemissionavgbyhouse)
-- [getEmissionConsumed](house.default.md#getemissionconsumed)
-- [getEmissionEstimated](house.default.md#getemissionestimated)
-- [build](house.default.md#build)
+- [computeStudy](#computestudy)
+- [getData](#getdata)
+- [getDataset](#getdataset)
+- [getEmissionAvg](#getemissionavg)
+- [getEmissionAvgByHouse](#getemissionavgbyhouse)
+- [getEmissionConsumed](#getemissionconsumed)
+- [getEmissionEstimated](#getemissionestimated)
+- [build](#build)
 
 ## Constructors
 
@@ -58,19 +54,11 @@
 | `dataSet` | `DataE` |
 | `data` | `DataI` |
 
-#### Defined in
-
-[house/index.ts:44](https://github.com/CompteCO2/Carbon-Weight/blob/5a2d1de/src/house/index.ts#L44)
-
 ## Properties
 
 ### avgEmission
 
 • `Private` **avgEmission**: `undefined` \| `number`
-
-#### Defined in
-
-[house/index.ts:36](https://github.com/CompteCO2/Carbon-Weight/blob/5a2d1de/src/house/index.ts#L36)
 
 ___
 
@@ -78,19 +66,11 @@ ___
 
 • `Private` **avgEmissionByHouse**: `undefined` \| `number`
 
-#### Defined in
-
-[house/index.ts:37](https://github.com/CompteCO2/Carbon-Weight/blob/5a2d1de/src/house/index.ts#L37)
-
 ___
 
 ### data
 
 • `Private` **data**: `DataI`
-
-#### Defined in
-
-[house/index.ts:41](https://github.com/CompteCO2/Carbon-Weight/blob/5a2d1de/src/house/index.ts#L41)
 
 ___
 
@@ -98,19 +78,11 @@ ___
 
 • `Private` **dataSet**: `DataE`
 
-#### Defined in
-
-[house/index.ts:42](https://github.com/CompteCO2/Carbon-Weight/blob/5a2d1de/src/house/index.ts#L42)
-
 ___
 
 ### emissionFromStudy
 
 • `Private` **emissionFromStudy**: `undefined` \| { `apartmentEmission`: `number` ; `houseEmission`: `number`  }
-
-#### Defined in
-
-[house/index.ts:38](https://github.com/CompteCO2/Carbon-Weight/blob/5a2d1de/src/house/index.ts#L38)
 
 ## Methods
 
@@ -140,10 +112,6 @@ The estimated co2 emission in kgCO2e/year
 | `apartmentEmission` | `number` |
 | `houseEmission` | `number` |
 
-#### Defined in
-
-[house/index.ts:163](https://github.com/CompteCO2/Carbon-Weight/blob/5a2d1de/src/house/index.ts#L163)
-
 ___
 
 ### getData
@@ -158,10 +126,6 @@ Return constants data loaded
 
 constant data loaded
 
-#### Defined in
-
-[house/index.ts:74](https://github.com/CompteCO2/Carbon-Weight/blob/5a2d1de/src/house/index.ts#L74)
-
 ___
 
 ### getDataset
@@ -175,10 +139,6 @@ Return dataset name
 `DataE`
 
 constant dataset loaded
-
-#### Defined in
-
-[house/index.ts:81](https://github.com/CompteCO2/Carbon-Weight/blob/5a2d1de/src/house/index.ts#L81)
 
 ___
 
@@ -197,10 +157,6 @@ Implementation is defined as a lazy singleton that compute only once.
 
 The estimated co2 emission in kgCO2e/year (per person)
 
-#### Defined in
-
-[house/index.ts:219](https://github.com/CompteCO2/Carbon-Weight/blob/5a2d1de/src/house/index.ts#L219)
-
 ___
 
 ### getEmissionAvgByHouse
@@ -217,10 +173,6 @@ Implementation is defined as a lazy singleton that compute only once.
 `number`
 
 The estimated co2 emission in kgCO2e/year (per house-apartment), -1 if information is not available.
-
-#### Defined in
-
-[house/index.ts:252](https://github.com/CompteCO2/Carbon-Weight/blob/5a2d1de/src/house/index.ts#L252)
 
 ___
 
@@ -244,10 +196,6 @@ Negative values are allowed (this could be due to energy provider correction)
 
 the real emission consummed from bills consumptions in kgCO2e
 -1 in case of error (constants not available from dataset)
-
-#### Defined in
-
-[house/index.ts:94](https://github.com/CompteCO2/Carbon-Weight/blob/5a2d1de/src/house/index.ts#L94)
 
 ___
 
@@ -277,15 +225,11 @@ If the region or region correction factor is not found - ClimateCoef = 1 is appl
   the estimated house emissions in kgCO2e/year
   -1 in case of error (constants not available from dataset)
 
-#### Defined in
-
-[house/index.ts:122](https://github.com/CompteCO2/Carbon-Weight/blob/5a2d1de/src/house/index.ts#L122)
-
 ___
 
 ### build
 
-▸ `Static` **build**(`dataset`): [`default`](house.default.md)
+▸ `Static` **build**(`dataset`):
 
 Create new instance from dataset
 
@@ -297,10 +241,4 @@ Create new instance from dataset
 
 #### Returns
 
-[`default`](house.default.md)
-
 new House calculator - Throw error if dataset not loaded.
-
-#### Defined in
-
-[house/index.ts:60](https://github.com/CompteCO2/Carbon-Weight/blob/5a2d1de/src/house/index.ts#L60)
