@@ -37,7 +37,7 @@ The carbon emission per food consumed factors are **expressed in kgCO2e/kg**. Th
 We use the factor emission average grouped as the following:
 
 - **Alcohol**: Wine, Beer - 2.05
-- **Bread**: Wheat flour - 77.9
+- **Bread**: Wheat flour - 1.5
 - **Cheese**: Cream cheese, all other kinds (goat, hard, soft) - 4.25
 - **Fish**: Canned tuna, Crustacean, Salmon/Trout (farmed, smoked, steak), Sea Bream/Bass (fillet), Whole wild fish - 7.67
 - **Harvest - Exotic**: By boat - 1.3, by flight - 27.4
